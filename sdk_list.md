@@ -1,7 +1,7 @@
 
 # MGMT SDK for azure-json migration
 
-Generated At: 2026-12-01 08:15:42.510790
+Generated At: 2026-12-02 14:48:10.305276
 
 ## Summary
 
@@ -267,14 +267,14 @@ Generated At: 2026-12-01 08:15:42.510790
 |252| azure-resourcemanager-cognitiveservices | 1.6.0-beta.1 | 2026-11-16 | TypeSpec | :white_check_mark: |  |  | False |
 |253| azure-resourcemanager-networksecurity | 1.0.0-beta.2 | 2026-11-17 | TypeSpec | :white_check_mark: |  |  | False |
 |254| azure-resourcemanager-containerservice | 2.68.0-beta.1 | 2026-11-17 | TypeSpec | :white_check_mark: |  |  | False |
-|255| azure-resourcemanager-mongocluster | 1.3.0 | 2026-11-17 | TypeSpec | :white_check_mark: |  |  | False |
-|256| azure-resourcemanager-network | 2.64.0 | 2026-11-18 | TypeSpec | :white_check_mark: |  |  | False |
-|257| azure-resourcemanager-confluent | 1.3.0-beta.2 | 2026-11-18 | TypeSpec | :white_check_mark: |  |  | False |
-|258| azure-resourcemanager-containerregistry | 2.57.0 | 2026-11-20 | TypeSpec | :white_check_mark: |  |  | False |
-|259| azure-resourcemanager-servicefabricmanagedclusters | 1.2.0-beta.3 | 2026-11-23 | TypeSpec | :white_check_mark: |  |  | False |
-|260| azure-resourcemanager-digitalassets | 1.0.0-beta.1 | 2026-11-25 | TypeSpec | :white_check_mark: |  |  | False |
-|261| azure-resourcemanager-netapp | 2.7.0-beta.1 | 2026-11-26 | TypeSpec | :white_check_mark: |  |  | False |
-|262| azure-resourcemanager-postgresqlflexibleserver | 3.1.0 | 2026-11-26 | TypeSpec | :white_check_mark: |  |  | False |
+|255| azure-resourcemanager-network | 2.64.0 | 2026-11-18 | TypeSpec | :white_check_mark: |  |  | False |
+|256| azure-resourcemanager-confluent | 1.3.0-beta.2 | 2026-11-18 | TypeSpec | :white_check_mark: |  |  | False |
+|257| azure-resourcemanager-containerregistry | 2.57.0 | 2026-11-20 | TypeSpec | :white_check_mark: |  |  | False |
+|258| azure-resourcemanager-servicefabricmanagedclusters | 1.2.0-beta.3 | 2026-11-23 | TypeSpec | :white_check_mark: |  |  | False |
+|259| azure-resourcemanager-digitalassets | 1.0.0-beta.1 | 2026-11-25 | TypeSpec | :white_check_mark: |  |  | False |
+|260| azure-resourcemanager-netapp | 2.7.0-beta.1 | 2026-11-26 | TypeSpec | :white_check_mark: |  |  | False |
+|261| azure-resourcemanager-postgresqlflexibleserver | 3.1.0 | 2026-11-26 | TypeSpec | :white_check_mark: |  |  | False |
+|262| azure-resourcemanager-mongocluster | 1.4.0-beta.1 | 2026-11-30 | TypeSpec | :white_check_mark: |  |  | False |
 
 ## Not planned
 
