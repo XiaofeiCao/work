@@ -1,7 +1,7 @@
 
 # MGMT SDK for azure-json migration
 
-Generated At: 2026-12-13 07:16:05.458291
+Generated At: 2026-12-14 07:19:50.704316
 
 ## Summary
 
@@ -19,79 +19,79 @@ Generated At: 2026-12-13 07:16:05.458291
 |4| azure-resourcemanager-desktopvirtualization | 1.2.0 | 2024-09-25 | Swagger | :white_check_mark: | package-2024-04 | desktopvirtualization | False |
 |5| azure-resourcemanager-webpubsub | 1.1.0 | 2024-09-26 | TypeSpec | :white_check_mark: |  |  | False |
 |6| azure-resourcemanager-fluidrelay | 1.1.0 | 2024-10-08 | Swagger | :white_check_mark: | package-2022-06-01 | fluidrelay | False |
-|7| azure-resourcemanager-oep | 1.0.0-beta.2 | 2024-10-09 | Swagger | :white_check_mark: | package-2021-06-01-preview | oep | False |
-|8| azure-resourcemanager-iotcentral | 1.1.0-beta.2 | 2024-10-09 | Swagger | :white_check_mark: | package-preview-2021-11 | iotcentral | False |
+|7| azure-resourcemanager-iotcentral | 1.1.0-beta.2 | 2024-10-09 | Swagger | :white_check_mark: | package-preview-2021-11 | iotcentral | False |
+|8| azure-resourcemanager-oep | 1.0.0-beta.2 | 2024-10-09 | Swagger | :white_check_mark: | package-2021-06-01-preview | oep | False |
 |9| azure-resourcemanager-alertsmanagement | 1.0.0-beta.2 | 2024-10-10 | Swagger | :white_check_mark: | package-2021-08 | alertsmanagement | False |
-|10| azure-resourcemanager-attestation | 1.0.0-beta.3 | 2024-10-14 | Swagger | :white_check_mark: | package-2020-10-01 | attestation | False |
-|11| azure-resourcemanager-billingbenefits | 1.0.0-beta.2 | 2024-10-14 | Swagger | :white_check_mark: | package-2022-11-01 | billingbenefits | False |
-|12| azure-resourcemanager-education | 1.0.0-beta.4 | 2024-10-14 | Swagger | :white_check_mark: | package-2021-12-01-preview | education | False |
-|13| azure-resourcemanager-customerinsights | 1.0.0-beta.3 | 2024-10-17 | Swagger | :white_check_mark: | package-2017-04 | customer-insights | False |
-|14| azure-resourcemanager-vmwarecloudsimple | 1.0.0-beta.3 | 2024-10-17 | Swagger | :white_check_mark: | package-2019-04-01 | vmwarecloudsimple | False |
+|10| azure-resourcemanager-billingbenefits | 1.0.0-beta.2 | 2024-10-14 | Swagger | :white_check_mark: | package-2022-11-01 | billingbenefits | False |
+|11| azure-resourcemanager-education | 1.0.0-beta.4 | 2024-10-14 | Swagger | :white_check_mark: | package-2021-12-01-preview | education | False |
+|12| azure-resourcemanager-attestation | 1.0.0-beta.3 | 2024-10-14 | Swagger | :white_check_mark: | package-2020-10-01 | attestation | False |
+|13| azure-resourcemanager-vmwarecloudsimple | 1.0.0-beta.3 | 2024-10-17 | Swagger | :white_check_mark: | package-2019-04-01 | vmwarecloudsimple | False |
+|14| azure-resourcemanager-customerinsights | 1.0.0-beta.3 | 2024-10-17 | Swagger | :white_check_mark: | package-2017-04 | customer-insights | False |
 |15| azure-resourcemanager-operationsmanagement | 1.0.0-beta.3 | 2024-10-17 | Swagger | :white_check_mark: | package-2015-11-preview | operationsmanagement | False |
 |16| azure-resourcemanager-delegatednetwork | 1.0.0-beta.3 | 2024-10-17 | Swagger | :white_check_mark: | package-2021-03-15 | dnc | False |
 |17| azure-resourcemanager-containerorchestratorruntime | 1.0.0-beta.1 | 2024-10-21 | TypeSpec | :white_check_mark: |  |  | False |
 |18| azure-resourcemanager-managementgroups | 1.0.0-beta.2 | 2024-10-28 | Swagger | :white_check_mark: | package-2021-04 | managementgroups | False |
 |19| azure-resourcemanager-devhub | 1.0.0-beta.3 | 2024-10-31 | Swagger | :white_check_mark: | package-preview-2022-10 | developerhub | False |
 |20| azure-resourcemanager-sqlvirtualmachine | 1.0.0-beta.5 | 2024-10-31 | Swagger | :white_check_mark: | package-preview-2022-08 | sqlvirtualmachine | False |
-|21| azure-resourcemanager-defendereasm | 1.0.0-beta.2 | 2024-10-31 | Swagger | :white_check_mark: | package-preview-2023-04 | riskiq | False |
-|22| azure-resourcemanager-springappdiscovery | 1.0.0-beta.2 | 2024-10-31 | Swagger | :white_check_mark: | package-2023-01-01-preview | offazurespringboot | False |
-|23| azure-resourcemanager-healthdataaiservices | 1.0.0 | 2024-11-21 | TypeSpec | :white_check_mark: |  |  | False |
-|24| azure-resourcemanager-devopsinfrastructure | 1.0.0 | 2024-11-21 | TypeSpec | :white_check_mark: |  |  | False |
-|25| azure-resourcemanager-largeinstance | 1.0.0-beta.2 | 2024-12-03 | Swagger | :white_check_mark: | package-2023-07-20-preview | azurelargeinstance | False |
-|26| azure-resourcemanager-quantum | 1.0.0-beta.3 | 2024-12-03 | Swagger | :white_check_mark: | package-2023-11-13-preview | quantum | False |
-|27| azure-resourcemanager-migrationdiscoverysap | 1.0.0-beta.2 | 2024-12-06 | Swagger | :white_check_mark: | package-preview-2023-10 | specification/workloads/resource-manager/Microsoft.Workloads/SAPDiscoverySites/readme.md | False |
-|28| azure-resourcemanager-digitaltwins | 1.3.0 | 2024-12-06 | Swagger | :white_check_mark: | package-2023-01 | digitaltwins | False |
-|29| azure-resourcemanager-graphservices | 1.1.0 | 2024-12-06 | Swagger | :white_check_mark: | package-2023-04-13 | graphservicesprod | False |
-|30| azure-resourcemanager-resourcegraph | 1.1.0 | 2024-12-06 | Swagger | :white_check_mark: | package-2021-03 | resourcegraph | False |
-|31| azure-resourcemanager-workloads | 1.1.0 | 2024-12-06 | Swagger | :white_check_mark: | package-2023-04 | workloads | False |
-|32| azure-resourcemanager-voiceservices | 1.1.0 | 2024-12-06 | Swagger | :white_check_mark: | package-2023-01-31 | voiceservices | False |
-|33| azure-resourcemanager-maps | 1.1.0 | 2024-12-11 | Swagger | :white_check_mark: | package-2023-06 | maps | False |
-|34| azure-resourcemanager-resourcemover | 1.2.0 | 2024-12-11 | Swagger | :white_check_mark: | package-2023-08-01 | resourcemover | False |
-|35| azure-resourcemanager-kubernetesconfiguration | 1.1.0 | 2024-12-11 | Swagger | :white_check_mark: | package-2023-05 | kubernetesconfiguration | False |
+|21| azure-resourcemanager-springappdiscovery | 1.0.0-beta.2 | 2024-10-31 | Swagger | :white_check_mark: | package-2023-01-01-preview | offazurespringboot | False |
+|22| azure-resourcemanager-defendereasm | 1.0.0-beta.2 | 2024-10-31 | Swagger | :white_check_mark: | package-preview-2023-04 | riskiq | False |
+|23| azure-resourcemanager-devopsinfrastructure | 1.0.0 | 2024-11-21 | TypeSpec | :white_check_mark: |  |  | False |
+|24| azure-resourcemanager-healthdataaiservices | 1.0.0 | 2024-11-21 | TypeSpec | :white_check_mark: |  |  | False |
+|25| azure-resourcemanager-quantum | 1.0.0-beta.3 | 2024-12-03 | Swagger | :white_check_mark: | package-2023-11-13-preview | quantum | False |
+|26| azure-resourcemanager-largeinstance | 1.0.0-beta.2 | 2024-12-03 | Swagger | :white_check_mark: | package-2023-07-20-preview | azurelargeinstance | False |
+|27| azure-resourcemanager-voiceservices | 1.1.0 | 2024-12-06 | Swagger | :white_check_mark: | package-2023-01-31 | voiceservices | False |
+|28| azure-resourcemanager-migrationdiscoverysap | 1.0.0-beta.2 | 2024-12-06 | Swagger | :white_check_mark: | package-preview-2023-10 | specification/workloads/resource-manager/Microsoft.Workloads/SAPDiscoverySites/readme.md | False |
+|29| azure-resourcemanager-digitaltwins | 1.3.0 | 2024-12-06 | Swagger | :white_check_mark: | package-2023-01 | digitaltwins | False |
+|30| azure-resourcemanager-workloads | 1.1.0 | 2024-12-06 | Swagger | :white_check_mark: | package-2023-04 | workloads | False |
+|31| azure-resourcemanager-resourcegraph | 1.1.0 | 2024-12-06 | Swagger | :white_check_mark: | package-2021-03 | resourcegraph | False |
+|32| azure-resourcemanager-graphservices | 1.1.0 | 2024-12-06 | Swagger | :white_check_mark: | package-2023-04-13 | graphservicesprod | False |
+|33| azure-resourcemanager-resourcemover | 1.2.0 | 2024-12-11 | Swagger | :white_check_mark: | package-2023-08-01 | resourcemover | False |
+|34| azure-resourcemanager-kubernetesconfiguration | 1.1.0 | 2024-12-11 | Swagger | :white_check_mark: | package-2023-05 | kubernetesconfiguration | False |
+|35| azure-resourcemanager-maps | 1.1.0 | 2024-12-11 | Swagger | :white_check_mark: | package-2023-06 | maps | False |
 |36| azure-resourcemanager-loadtesting | 1.1.0 | 2024-12-12 | Swagger | :white_check_mark: | package-2022-12-01 | loadtestservice | False |
 |37| azure-resourcemanager-apicenter | 1.1.0 | 2024-12-13 | Swagger | :white_check_mark: | package-2024-03 | apicenter | False |
-|38| azure-resourcemanager-connectedvmware | 1.1.0 | 2024-12-13 | Swagger | :white_check_mark: | package-2023-10 | connectedvmware | False |
-|39| azure-resourcemanager-hybridcontainerservice | 1.1.0 | 2024-12-13 | Swagger | :white_check_mark: | package-2024-01 | hybridaks | False |
-|40| azure-resourcemanager-deviceupdate | 1.1.0 | 2024-12-13 | Swagger | :white_check_mark: | package-2023-07-01 | deviceupdate | False |
-|41| azure-resourcemanager-hybridnetwork | 1.1.0 | 2024-12-13 | Swagger | :white_check_mark: | package-2023-09-01 | hybridnetwork | False |
-|42| azure-resourcemanager-frontdoor | 1.1.0 | 2024-12-19 | Swagger | :white_check_mark: | package-2024-02 | frontdoor | False |
-|43| azure-resourcemanager-support | 1.1.0 | 2024-12-19 | Swagger | :white_check_mark: | package-2024-04 | support | False |
-|44| azure-resourcemanager-healthcareapis | 1.2.0 | 2024-12-19 | Swagger | :white_check_mark: | package-2024-03-31 | healthcareapis | False |
-|45| azure-resourcemanager-sphere | 1.1.0 | 2024-12-19 | Swagger | :white_check_mark: | package-2024-04-01 | sphere | False |
+|38| azure-resourcemanager-deviceupdate | 1.1.0 | 2024-12-13 | Swagger | :white_check_mark: | package-2023-07-01 | deviceupdate | False |
+|39| azure-resourcemanager-hybridnetwork | 1.1.0 | 2024-12-13 | Swagger | :white_check_mark: | package-2023-09-01 | hybridnetwork | False |
+|40| azure-resourcemanager-connectedvmware | 1.1.0 | 2024-12-13 | Swagger | :white_check_mark: | package-2023-10 | connectedvmware | False |
+|41| azure-resourcemanager-hybridcontainerservice | 1.1.0 | 2024-12-13 | Swagger | :white_check_mark: | package-2024-01 | hybridaks | False |
+|42| azure-resourcemanager-support | 1.1.0 | 2024-12-19 | Swagger | :white_check_mark: | package-2024-04 | support | False |
+|43| azure-resourcemanager-sphere | 1.1.0 | 2024-12-19 | Swagger | :white_check_mark: | package-2024-04-01 | sphere | False |
+|44| azure-resourcemanager-frontdoor | 1.1.0 | 2024-12-19 | Swagger | :white_check_mark: | package-2024-02 | frontdoor | False |
+|45| azure-resourcemanager-healthcareapis | 1.2.0 | 2024-12-19 | Swagger | :white_check_mark: | package-2024-03-31 | healthcareapis | False |
 |46| azure-resourcemanager-mysqlflexibleserver | 1.0.0 | 2024-12-20 | Swagger | :white_check_mark: | package-flexibleserver-2021-05-01 | mysql | False |
-|47| azure-resourcemanager-databoxedge | 1.0.0 | 2024-12-23 | Swagger | :white_check_mark: | package-2019-08 | databoxedge | False |
-|48| azure-resourcemanager-postgresql | 1.1.0 | 2024-12-23 | Swagger | :white_check_mark: | package-2020-01-01 | postgresql | False |
+|47| azure-resourcemanager-postgresql | 1.1.0 | 2024-12-23 | Swagger | :white_check_mark: | package-2020-01-01 | postgresql | False |
+|48| azure-resourcemanager-synapse | 1.0.0 | 2024-12-23 | Swagger | :white_check_mark: | package-2021-03 | synapse | False |
 |49| azure-resourcemanager-advisor | 1.0.0 | 2024-12-23 | Swagger | :white_check_mark: | package-2020-01 | advisor | False |
-|50| azure-resourcemanager-automation | 1.0.0 | 2024-12-23 | Swagger | :white_check_mark: | package-2022-02-22 | automation | False |
-|51| azure-resourcemanager-synapse | 1.0.0 | 2024-12-23 | Swagger | :white_check_mark: | package-2021-03 | synapse | False |
-|52| azure-resourcemanager-azurestack | 1.0.0 | 2024-12-23 | Swagger | :white_check_mark: | package-2022-06 | azurestack | False |
-|53| azure-resourcemanager-databricks | 1.0.0 | 2024-12-23 | TypeSpec | :white_check_mark: |  |  | False |
-|54| azure-resourcemanager-costmanagement | 1.0.0 | 2024-12-24 | Swagger | :white_check_mark: | package-2022-10 | cost-management | False |
-|55| azure-resourcemanager-mariadb | 1.0.0 | 2024-12-24 | Swagger | :white_check_mark: | package-2020-01-01 | mariadb | False |
-|56| azure-resourcemanager-signalr | 1.0.0 | 2024-12-24 | Swagger | :white_check_mark: | package-2023-02-01 | signalr | False |
+|50| azure-resourcemanager-databricks | 1.0.0 | 2024-12-23 | TypeSpec | :white_check_mark: |  |  | False |
+|51| azure-resourcemanager-azurestack | 1.0.0 | 2024-12-23 | Swagger | :white_check_mark: | package-2022-06 | azurestack | False |
+|52| azure-resourcemanager-automation | 1.0.0 | 2024-12-23 | Swagger | :white_check_mark: | package-2022-02-22 | automation | False |
+|53| azure-resourcemanager-databoxedge | 1.0.0 | 2024-12-23 | Swagger | :white_check_mark: | package-2019-08 | databoxedge | False |
+|54| azure-resourcemanager-signalr | 1.0.0 | 2024-12-24 | Swagger | :white_check_mark: | package-2023-02-01 | signalr | False |
+|55| azure-resourcemanager-costmanagement | 1.0.0 | 2024-12-24 | Swagger | :white_check_mark: | package-2022-10 | cost-management | False |
+|56| azure-resourcemanager-mariadb | 1.0.0 | 2024-12-24 | Swagger | :white_check_mark: | package-2020-01-01 | mariadb | False |
 |57| azure-resourcemanager-logic | 1.0.0 | 2024-12-24 | Swagger | :white_check_mark: | package-2019-05 | logic | False |
-|58| azure-resourcemanager-orbital | 1.0.0 | 2024-12-25 | Swagger | :white_check_mark: | package-2022-11-01 | orbital | False |
-|59| azure-resourcemanager-peering | 1.0.0 | 2024-12-25 | Swagger | :white_check_mark: | package-2021-01-01 | peering | False |
-|60| azure-resourcemanager-devcenter | 1.0.0 | 2024-12-25 | Swagger | :white_check_mark: | package-2024-02 | devcenter | False |
-|61| azure-resourcemanager-reservations | 1.0.0 | 2024-12-25 | Swagger | :white_check_mark: | package-2022-11 | reservations | False |
-|62| azure-resourcemanager-marketplaceordering | 1.0.0 | 2024-12-26 | Swagger | :white_check_mark: | package-2021-01-01 | marketplaceordering | False |
-|63| azure-resourcemanager-labservices | 1.0.0 | 2024-12-26 | Swagger | :white_check_mark: | package-2022-08 | labservices | False |
-|64| azure-resourcemanager-notificationhubs | 1.0.0 | 2024-12-26 | Swagger | :white_check_mark: | package-2017-04 | notificationhubs | False |
-|65| azure-resourcemanager-timeseriesinsights | 1.0.0 | 2024-12-26 | Swagger | :white_check_mark: | package-2020-05-15 | timeseriesinsights | False |
-|66| azure-resourcemanager-servicelinker | 1.0.0 | 2024-12-26 | Swagger | :white_check_mark: | package-2022-05-01 | servicelinker | False |
-|67| azure-resourcemanager-dynatrace | 1.0.0 | 2024-12-26 | Swagger | :white_check_mark: | package-2023-04-27 | dynatrace | False |
-|68| azure-resourcemanager-azurearcdata | 1.0.0 | 2025-01-02 | Swagger | :white_check_mark: | package-2021-08-01 | azurearcdata | False |
-|69| azure-resourcemanager-automanage | 1.0.0 | 2025-01-02 | Swagger | :white_check_mark: | package-2022-05 | automanage | False |
-|70| azure-resourcemanager-edgeorder | 1.0.0 | 2025-01-02 | Swagger | :white_check_mark: | package-2021-12 | edgeorder | False |
+|58| azure-resourcemanager-reservations | 1.0.0 | 2024-12-25 | Swagger | :white_check_mark: | package-2022-11 | reservations | False |
+|59| azure-resourcemanager-orbital | 1.0.0 | 2024-12-25 | Swagger | :white_check_mark: | package-2022-11-01 | orbital | False |
+|60| azure-resourcemanager-peering | 1.0.0 | 2024-12-25 | Swagger | :white_check_mark: | package-2021-01-01 | peering | False |
+|61| azure-resourcemanager-devcenter | 1.0.0 | 2024-12-25 | Swagger | :white_check_mark: | package-2024-02 | devcenter | False |
+|62| azure-resourcemanager-notificationhubs | 1.0.0 | 2024-12-26 | Swagger | :white_check_mark: | package-2017-04 | notificationhubs | False |
+|63| azure-resourcemanager-timeseriesinsights | 1.0.0 | 2024-12-26 | Swagger | :white_check_mark: | package-2020-05-15 | timeseriesinsights | False |
+|64| azure-resourcemanager-dynatrace | 1.0.0 | 2024-12-26 | Swagger | :white_check_mark: | package-2023-04-27 | dynatrace | False |
+|65| azure-resourcemanager-servicelinker | 1.0.0 | 2024-12-26 | Swagger | :white_check_mark: | package-2022-05-01 | servicelinker | False |
+|66| azure-resourcemanager-labservices | 1.0.0 | 2024-12-26 | Swagger | :white_check_mark: | package-2022-08 | labservices | False |
+|67| azure-resourcemanager-marketplaceordering | 1.0.0 | 2024-12-26 | Swagger | :white_check_mark: | package-2021-01-01 | marketplaceordering | False |
+|68| azure-resourcemanager-edgeorder | 1.0.0 | 2025-01-02 | Swagger | :white_check_mark: | package-2021-12 | edgeorder | False |
+|69| azure-resourcemanager-purview | 1.0.0 | 2025-01-02 | Swagger | :white_check_mark: | package-2021-07-01 | purview | False |
+|70| azure-resourcemanager-azurearcdata | 1.0.0 | 2025-01-02 | Swagger | :white_check_mark: | package-2021-08-01 | azurearcdata | False |
 |71| azure-resourcemanager-botservice | 1.0.0 | 2025-01-02 | Swagger | :white_check_mark: | package-2021-03-01 | botservice | False |
-|72| azure-resourcemanager-purview | 1.0.0 | 2025-01-02 | Swagger | :white_check_mark: | package-2021-07-01 | purview | False |
-|73| azure-resourcemanager-baremetalinfrastructure | 1.0.0 | 2025-01-02 | Swagger | :white_check_mark: | package-2021-08-09 | baremetalinfrastructure | False |
+|72| azure-resourcemanager-baremetalinfrastructure | 1.0.0 | 2025-01-02 | Swagger | :white_check_mark: | package-2021-08-09 | baremetalinfrastructure | False |
+|73| azure-resourcemanager-automanage | 1.0.0 | 2025-01-02 | Swagger | :white_check_mark: | package-2022-05 | automanage | False |
 |74| azure-resourcemanager-storagepool | 1.0.0 | 2025-01-03 | Swagger | :white_check_mark: | package-2021-08-01 | storagepool | False |
-|75| azure-resourcemanager-extendedlocation | 1.0.0 | 2025-01-03 | Swagger | :white_check_mark: | package-2021-08-15 | extendedlocation | False |
-|76| azure-resourcemanager-datalakestore | 1.0.0 | 2025-01-03 | Swagger | :white_check_mark: | package-2016-11 | datalake-store | False |
-|77| azure-resourcemanager-managedapplications | 1.0.0 | 2025-01-03 | Swagger | :white_check_mark: | package-managedapplications-2021-07 | solutions | False |
-|78| azure-resourcemanager-datalakeanalytics | 1.0.0 | 2025-01-03 | Swagger | :white_check_mark: | package-2016-11 | datalake-analytics | False |
-|79| azure-resourcemanager-streamanalytics | 1.0.0 | 2025-01-03 | Swagger | :white_check_mark: | package-pure-2020-03 | streamanalytics | False |
+|75| azure-resourcemanager-datalakestore | 1.0.0 | 2025-01-03 | Swagger | :white_check_mark: | package-2016-11 | datalake-store | False |
+|76| azure-resourcemanager-datalakeanalytics | 1.0.0 | 2025-01-03 | Swagger | :white_check_mark: | package-2016-11 | datalake-analytics | False |
+|77| azure-resourcemanager-extendedlocation | 1.0.0 | 2025-01-03 | Swagger | :white_check_mark: | package-2021-08-15 | extendedlocation | False |
+|78| azure-resourcemanager-streamanalytics | 1.0.0 | 2025-01-03 | Swagger | :white_check_mark: | package-pure-2020-03 | streamanalytics | False |
+|79| azure-resourcemanager-managedapplications | 1.0.0 | 2025-01-03 | Swagger | :white_check_mark: | package-managedapplications-2021-07 | solutions | False |
 |80| azure-resourcemanager-kusto | 1.2.0 | 2025-01-24 | Swagger | :white_check_mark: | package-2024-04 | azure-kusto | False |
 |81| azure-resourcemanager-impactreporting | 1.0.0-beta.1 | 2025-02-19 | TypeSpec | :white_check_mark: |  |  | False |
 |82| azure-resourcemanager-migration-assessment | 1.0.0-beta.1 | 2025-02-26 | Swagger | :white_check_mark: | package-2023-03 | specification/migrate/resource-manager/Microsoft.Migrate/AssessmentProjects/readme.md | False |
@@ -107,8 +107,8 @@ Generated At: 2026-12-13 07:16:05.458291
 |92| azure-resourcemanager-arizeaiobservabilityeval | 1.0.0 | 2025-05-08 | TypeSpec | :white_check_mark: |  |  | False |
 |93| azure-resourcemanager-lambdatesthyperexecute | 1.0.0 | 2025-05-12 | TypeSpec | :white_check_mark: |  |  | False |
 |94| azure-resourcemanager-confidentialledger | 1.1.0-beta.1 | 2025-05-15 | Swagger | :white_check_mark: | package-preview-2024-09 | confidentialledger | False |
-|95| azure-resourcemanager-mediaservices | 2.4.0 | 2025-05-26 | Swagger | :white_check_mark: | package-account-2023-01 | mediaservices | False |
-|96| azure-resourcemanager-kubernetesconfiguration-fluxconfigurations | 1.0.0-beta.1 | 2025-05-26 | Swagger | :white_check_mark: | package-2025-04 | specification/kubernetesconfiguration/resource-manager/Microsoft.KubernetesConfiguration/fluxConfigurations/readme.md | False |
+|95| azure-resourcemanager-kubernetesconfiguration-fluxconfigurations | 1.0.0-beta.1 | 2025-05-26 | Swagger | :white_check_mark: | package-2025-04 | specification/kubernetesconfiguration/resource-manager/Microsoft.KubernetesConfiguration/fluxConfigurations/readme.md | False |
+|96| azure-resourcemanager-mediaservices | 2.4.0 | 2025-05-26 | Swagger | :white_check_mark: | package-account-2023-01 | mediaservices | False |
 |97| azure-resourcemanager-kubernetesconfiguration-extensiontypes | 1.0.0-beta.1 | 2025-05-28 | Swagger | :white_check_mark: | package-preview-2024-11 | specification/kubernetesconfiguration/resource-manager/Microsoft.KubernetesConfiguration/extensionTypes/readme.md | False |
 |98| azure-resourcemanager-recoveryservicesdatareplication | 1.0.0 | 2025-06-04 | TypeSpec | :white_check_mark: |  |  | False |
 |99| azure-resourcemanager-onlineexperimentation | 1.0.0-beta.1 | 2025-06-10 | TypeSpec | :white_check_mark: |  |  | False |
@@ -139,15 +139,15 @@ Generated At: 2026-12-13 07:16:05.458291
 |124| azure-resourcemanager-resources-deploymentstacks | 1.1.0 | 2026-02-06 | TypeSpec | :white_check_mark: |  |  | False |
 |125| azure-resourcemanager-computebulkactions | 1.0.0-beta.1 | 2026-02-10 | TypeSpec | :white_check_mark: |  |  | False |
 |126| azure-resourcemanager-disconnectedoperations | 1.0.0 | 2026-02-26 | TypeSpec | :white_check_mark: |  |  | False |
-|127| azure-resourcemanager-selfhelp | 1.1.0-beta.6 | 2026-03-03 | TypeSpec | :white_check_mark: |  |  | False |
-|128| azure-resourcemanager-elastic | 1.2.0 | 2026-03-03 | TypeSpec | :white_check_mark: |  |  | False |
-|129| azure-resourcemanager-networkfunction | 1.0.0 | 2026-03-04 | TypeSpec | :white_check_mark: |  |  | False |
-|130| azure-resourcemanager-cosmosdbforpostgresql | 1.1.0-beta.3 | 2026-03-04 | TypeSpec | :white_check_mark: |  |  | False |
+|127| azure-resourcemanager-elastic | 1.2.0 | 2026-03-03 | TypeSpec | :white_check_mark: |  |  | False |
+|128| azure-resourcemanager-selfhelp | 1.1.0-beta.6 | 2026-03-03 | TypeSpec | :white_check_mark: |  |  | False |
+|129| azure-resourcemanager-cosmosdbforpostgresql | 1.1.0-beta.3 | 2026-03-04 | TypeSpec | :white_check_mark: |  |  | False |
+|130| azure-resourcemanager-networkfunction | 1.0.0 | 2026-03-04 | TypeSpec | :white_check_mark: |  |  | False |
 |131| azure-resourcemanager-powerbidedicated | 1.1.0 | 2026-03-05 | TypeSpec | :white_check_mark: |  |  | False |
 |132| azure-resourcemanager-managedops | 1.0.0-beta.2 | 2026-03-06 | TypeSpec | :white_check_mark: |  |  | False |
 |133| azure-resourcemanager-standbypool | 1.2.0 | 2026-03-10 | TypeSpec | :white_check_mark: |  |  | False |
-|134| azure-resourcemanager-nginx | 1.1.0 | 2026-03-13 | TypeSpec | :white_check_mark: |  |  | False |
-|135| azure-resourcemanager-neonpostgres | 1.0.1 | 2026-03-13 | TypeSpec | :white_check_mark: |  |  | False |
+|134| azure-resourcemanager-neonpostgres | 1.0.1 | 2026-03-13 | TypeSpec | :white_check_mark: |  |  | False |
+|135| azure-resourcemanager-nginx | 1.1.0 | 2026-03-13 | TypeSpec | :white_check_mark: |  |  | False |
 |136| azure-resourcemanager-datafactory | 1.3.0-beta.1 | 2026-03-23 | TypeSpec | :white_check_mark: |  |  | False |
 |137| azure-resourcemanager-planetarycomputer | 1.0.0 | 2026-03-25 | TypeSpec | :white_check_mark: |  |  | False |
 |138| azure-resourcemanager-playwright | 1.1.0-beta.1 | 2026-04-06 | TypeSpec | :white_check_mark: |  |  | False |
@@ -157,14 +157,14 @@ Generated At: 2026-12-13 07:16:05.458291
 |142| azure-resourcemanager-fileshares | 1.0.0-beta.1 | 2026-05-06 | TypeSpec | :white_check_mark: |  |  | False |
 |143| azure-resourcemanager-servicefabric | 1.1.0-beta.1 | 2026-05-06 | TypeSpec | :white_check_mark: |  |  | False |
 |144| azure-resourcemanager-security | 1.1.0-beta.1 | 2026-05-10 | TypeSpec | :white_check_mark: |  |  | False |
-|145| azure-resourcemanager-appcomplianceautomation | 1.1.0 | 2026-05-20 | TypeSpec | :white_check_mark: |  |  | False |
-|146| azure-resourcemanager-imagebuilder | 1.3.0 | 2026-05-20 | TypeSpec | :white_check_mark: |  |  | False |
+|145| azure-resourcemanager-imagebuilder | 1.3.0 | 2026-05-20 | TypeSpec | :white_check_mark: |  |  | False |
+|146| azure-resourcemanager-appcomplianceautomation | 1.1.0 | 2026-05-20 | TypeSpec | :white_check_mark: |  |  | False |
 |147| azure-resourcemanager-changeanalysis | 1.1.1 | 2026-06-01 | Swagger | :white_check_mark: | package-2021-04-01 | changeanalysis | False |
 |148| azure-resourcemanager-monitor-slis | 1.0.0-beta.2 | 2026-06-02 | TypeSpec | :white_check_mark: |  |  | False |
 |149| azure-resourcemanager-managednetworkfabric | 2.0.0 | 2026-06-03 | TypeSpec | :white_check_mark: |  |  | False |
 |150| azure-resourcemanager-computeschedule | 1.2.0-beta.2 | 2026-06-04 | TypeSpec | :white_check_mark: |  |  | False |
-|151| azure-resourcemanager-artifactsigning | 1.1.0-beta.1 | 2026-06-09 | TypeSpec | :white_check_mark: |  |  | False |
-|152| azure-resourcemanager-trustedsigning | 1.0.0-beta.2 | 2026-06-09 | TypeSpec | :white_check_mark: |  |  | False |
+|151| azure-resourcemanager-trustedsigning | 1.0.0-beta.2 | 2026-06-09 | TypeSpec | :white_check_mark: |  |  | False |
+|152| azure-resourcemanager-artifactsigning | 1.1.0-beta.1 | 2026-06-09 | TypeSpec | :white_check_mark: |  |  | False |
 |153| azure-resourcemanager-programenrollment | 1.0.0-beta.1 | 2026-06-10 | TypeSpec | :white_check_mark: |  |  | False |
 |154| azure-resourcemanager-devtestlabs | 1.2.0 | 2026-06-11 | TypeSpec | :white_check_mark: |  |  | False |
 |155| azure-resourcemanager-mongodbatlas | 1.1.0-beta.1 | 2026-06-20 | TypeSpec | :white_check_mark: |  |  | False |
@@ -175,8 +175,8 @@ Generated At: 2026-12-13 07:16:05.458291
 |160| azure-resourcemanager-computelimit | 1.4.0 | 2026-07-17 | TypeSpec | :white_check_mark: |  |  | False |
 |161| azure-resourcemanager-connectedcache | 1.0.0 | 2026-07-23 | TypeSpec | :white_check_mark: |  |  | False |
 |162| azure-resourcemanager-iotoperations | 1.2.0 | 2026-07-28 | TypeSpec | :white_check_mark: |  |  | False |
-|163| azure-resourcemanager-containerservicepreparedimgspec | 1.0.0-beta.1 | 2026-07-29 | TypeSpec | :white_check_mark: |  |  | False |
-|164| azure-resourcemanager-purestorageblock | 1.1.0-beta.1 | 2026-07-29 | TypeSpec | :white_check_mark: |  |  | False |
+|163| azure-resourcemanager-purestorageblock | 1.1.0-beta.1 | 2026-07-29 | TypeSpec | :white_check_mark: |  |  | False |
+|164| azure-resourcemanager-containerservicepreparedimgspec | 1.0.0-beta.1 | 2026-07-29 | TypeSpec | :white_check_mark: |  |  | False |
 |165| azure-resourcemanager-edgezones | 1.0.0 | 2026-07-30 | TypeSpec | :white_check_mark: |  |  | False |
 |166| azure-resourcemanager-discovery | 1.0.0-beta.1 | 2026-08-03 | TypeSpec | :white_check_mark: |  |  | False |
 |167| azure-resourcemanager-hardwaresecuritymodules | 1.2.0-beta.1 | 2026-08-04 | TypeSpec | :white_check_mark: |  |  | False |
@@ -189,11 +189,11 @@ Generated At: 2026-12-13 07:16:05.458291
 |174| azure-resourcemanager-hybridconnectivity | 1.2.0 | 2026-08-21 | TypeSpec | :white_check_mark: |  |  | False |
 |175| azure-resourcemanager-resources-deployments | 1.0.0 | 2026-08-25 | TypeSpec | :white_check_mark: |  |  | False |
 |176| azure-resourcemanager-terraform | 1.0.0-beta.2 | 2026-08-27 | TypeSpec | :white_check_mark: |  |  | False |
-|177| azure-resourcemanager-servicenetworking | 1.2.0 | 2026-08-27 | TypeSpec | :white_check_mark: |  |  | False |
-|178| azure-resourcemanager-enclave | 1.0.0 | 2026-08-27 | TypeSpec | :white_check_mark: |  |  | False |
-|179| azure-resourcemanager-providerhub | 3.0.0 | 2026-09-02 | TypeSpec | :white_check_mark: |  |  | False |
+|177| azure-resourcemanager-enclave | 1.0.0 | 2026-08-27 | TypeSpec | :white_check_mark: |  |  | False |
+|178| azure-resourcemanager-servicenetworking | 1.2.0 | 2026-08-27 | TypeSpec | :white_check_mark: |  |  | False |
+|179| azure-resourcemanager-storagecache | 1.3.0 | 2026-09-02 | TypeSpec | :white_check_mark: |  |  | False |
 |180| azure-resourcemanager-newrelicobservability | 1.3.0 | 2026-09-02 | TypeSpec | :white_check_mark: |  |  | False |
-|181| azure-resourcemanager-storagecache | 1.3.0 | 2026-09-02 | TypeSpec | :white_check_mark: |  |  | False |
+|181| azure-resourcemanager-providerhub | 3.0.0 | 2026-09-02 | TypeSpec | :white_check_mark: |  |  | False |
 |182| azure-resourcemanager-avs | 1.5.0 | 2026-09-03 | TypeSpec | :white_check_mark: |  |  | False |
 |183| azure-resourcemanager-storagemover | 1.6.0 | 2026-09-08 | TypeSpec | :white_check_mark: |  |  | False |
 |184| azure-resourcemanager-networkcloud | 2.2.0 | 2026-09-14 | TypeSpec | :white_check_mark: |  |  | False |
@@ -211,55 +211,55 @@ Generated At: 2026-12-13 07:16:05.458291
 |196| azure-resourcemanager-weightsandbiases | 1.0.1 | 2026-09-30 | TypeSpec | :white_check_mark: |  |  | False |
 |197| azure-resourcemanager-elasticsan | 1.3.0-beta.1 | 2026-10-02 | TypeSpec | :white_check_mark: |  |  | False |
 |198| azure-resourcemanager-storagediscovery | 1.1.0-beta.1 | 2026-10-02 | TypeSpec | :white_check_mark: |  |  | False |
-|199| azure-resourcemanager-deviceprovisioningservices | 1.3.0 | 2026-10-08 | TypeSpec | :white_check_mark: |  |  | False |
-|200| azure-resourcemanager-applicationinsights | 1.2.0-beta.2 | 2026-10-08 | TypeSpec | :white_check_mark: |  |  | False |
-|201| azure-resourcemanager-resiliencemanagement | 1.0.0 | 2026-10-09 | TypeSpec | :white_check_mark: |  |  | False |
-|202| azure-resourcemanager-loganalytics | 2.3.0 | 2026-10-09 | TypeSpec | :white_check_mark: |  |  | False |
+|199| azure-resourcemanager-applicationinsights | 1.2.0-beta.2 | 2026-10-08 | TypeSpec | :white_check_mark: |  |  | False |
+|200| azure-resourcemanager-deviceprovisioningservices | 1.3.0 | 2026-10-08 | TypeSpec | :white_check_mark: |  |  | False |
+|201| azure-resourcemanager-loganalytics | 2.3.0 | 2026-10-09 | TypeSpec | :white_check_mark: |  |  | False |
+|202| azure-resourcemanager-resiliencemanagement | 1.0.0 | 2026-10-09 | TypeSpec | :white_check_mark: |  |  | False |
 |203| azure-resourcemanager-monitor-workspaces | 1.1.0-beta.1 | 2026-10-13 | TypeSpec | :white_check_mark: |  |  | False |
 |204| azure-resourcemanager-recoveryservicesbackup | 1.9.0 | 2026-10-14 | TypeSpec | :white_check_mark: |  |  | False |
 |205| azure-resourcemanager-azurestackhci | 1.2.0 | 2026-10-15 | TypeSpec | :white_check_mark: |  |  | False |
 |206| azure-resourcemanager-cloudhealth | 1.0.0 | 2026-10-15 | TypeSpec | :white_check_mark: |  |  | False |
-|207| azure-resourcemanager-koreaiartemis | 1.0.0-beta.1 | 2026-10-19 | TypeSpec | :white_check_mark: |  |  | False |
-|208| azure-resourcemanager-maintenance | 1.1.0-beta.4 | 2026-10-19 | TypeSpec | :white_check_mark: |  |  | False |
+|207| azure-resourcemanager-maintenance | 1.1.0-beta.4 | 2026-10-19 | TypeSpec | :white_check_mark: |  |  | False |
+|208| azure-resourcemanager-koreaiartemis | 1.0.0-beta.1 | 2026-10-19 | TypeSpec | :white_check_mark: |  |  | False |
 |209| azure-resourcemanager-edgeactions | 1.1.0 | 2026-10-20 | TypeSpec | :white_check_mark: |  |  | False |
 |210| azure-resourcemanager-durabletask | 1.2.0-beta.1 | 2026-10-20 | TypeSpec | :white_check_mark: |  |  | False |
 |211| azure-resourcemanager-redhatopenshifthcp | 1.0.0 | 2026-10-21 | TypeSpec | :white_check_mark: |  |  | False |
 |212| azure-resourcemanager-datatransfer | 1.0.0-beta.1 | 2026-10-23 | TypeSpec | :white_check_mark: |  |  | False |
-|213| azure-resourcemanager-relay | 1.2.0-beta.1 | 2026-10-26 | TypeSpec | :white_check_mark: |  |  | False |
-|214| azure-resourcemanager-hybridcompute | 1.2.0 | 2026-10-26 | TypeSpec | :white_check_mark: |  |  | False |
-|215| azure-resourcemanager-recoveryservicessiterecovery | 1.4.0 | 2026-10-30 | TypeSpec | :white_check_mark: |  |  | False |
-|216| azure-resourcemanager-recoveryservices | 1.9.0 | 2026-10-30 | TypeSpec | :white_check_mark: |  |  | False |
-|217| azure-resourcemanager-cdn | 2.55.1 | 2026-11-02 | TypeSpec | :white_check_mark: |  |  | False |
-|218| azure-resourcemanager-trafficmanager | 2.55.1 | 2026-11-02 | TypeSpec | :white_check_mark: |  |  | False |
-|219| azure-resourcemanager-authorization | 2.54.1 | 2026-11-02 | TypeSpec | :white_check_mark: |  |  | False |
-|220| azure-resourcemanager-appservice | 2.57.1 | 2026-11-02 | TypeSpec | :white_check_mark: |  |  | False |
-|221| azure-resourcemanager-msi | 2.55.1 | 2026-11-02 | Swagger | :white_check_mark: |  | msi | False |
-|222| azure-resourcemanager-resources | 2.56.1 | 2026-11-02 | TypeSpec | :white_check_mark: |  |  | False |
+|213| azure-resourcemanager-hybridcompute | 1.2.0 | 2026-10-26 | TypeSpec | :white_check_mark: |  |  | False |
+|214| azure-resourcemanager-relay | 1.2.0-beta.1 | 2026-10-26 | TypeSpec | :white_check_mark: |  |  | False |
+|215| azure-resourcemanager-recoveryservices | 1.9.0 | 2026-10-30 | TypeSpec | :white_check_mark: |  |  | False |
+|216| azure-resourcemanager-recoveryservicessiterecovery | 1.4.0 | 2026-10-30 | TypeSpec | :white_check_mark: |  |  | False |
+|217| azure-resourcemanager-storage | 2.60.1 | 2026-11-02 | TypeSpec | :white_check_mark: |  |  | False |
+|218| azure-resourcemanager-cdn | 2.55.1 | 2026-11-02 | TypeSpec | :white_check_mark: |  |  | False |
+|219| azure-resourcemanager-msi | 2.55.1 | 2026-11-02 | Swagger | :white_check_mark: |  | msi | False |
+|220| azure-resourcemanager-resources | 2.56.1 | 2026-11-02 | TypeSpec | :white_check_mark: |  |  | False |
+|221| azure-resourcemanager-dns | 2.54.1 | 2026-11-02 | TypeSpec | :white_check_mark: |  |  | False |
+|222| azure-resourcemanager-trafficmanager | 2.55.1 | 2026-11-02 | TypeSpec | :white_check_mark: |  |  | False |
 |223| azure-resourcemanager-cosmos | 2.56.1 | 2026-11-02 | TypeSpec | :white_check_mark: |  |  | False |
-|224| azure-resourcemanager-storage | 2.60.1 | 2026-11-02 | TypeSpec | :white_check_mark: |  |  | False |
-|225| azure-resourcemanager-sql | 2.55.1 | 2026-11-02 | TypeSpec | :white_check_mark: |  |  | False |
-|226| azure-resourcemanager-redis | 2.54.1 | 2026-11-02 | TypeSpec | :white_check_mark: |  |  | False |
-|227| azure-resourcemanager-dns | 2.54.1 | 2026-11-02 | TypeSpec | :white_check_mark: |  |  | False |
+|224| azure-resourcemanager-redis | 2.54.1 | 2026-11-02 | TypeSpec | :white_check_mark: |  |  | False |
+|225| azure-resourcemanager-appservice | 2.57.1 | 2026-11-02 | TypeSpec | :white_check_mark: |  |  | False |
+|226| azure-resourcemanager-authorization | 2.54.1 | 2026-11-02 | TypeSpec | :white_check_mark: |  |  | False |
+|227| azure-resourcemanager-sql | 2.55.1 | 2026-11-02 | TypeSpec | :white_check_mark: |  |  | False |
 |228| azure-resourcemanager-sovereign | 1.0.0-beta.1 | 2026-11-03 | TypeSpec | :white_check_mark: |  |  | False |
 |229| azure-resourcemanager-chaos | 1.4.0 | 2026-11-04 | TypeSpec | :white_check_mark: |  |  | False |
 |230| azure-resourcemanager-compute-recommender | 1.0.0-beta.4 | 2026-11-05 | TypeSpec | :white_check_mark: |  |  | False |
 |231| azure-resourcemanager-commvaultcontentstore | 1.1.0 | 2026-11-05 | TypeSpec | :white_check_mark: |  |  | False |
-|232| azure-resourcemanager-horizondb | 1.0.0-beta.4 | 2026-11-06 | TypeSpec | :white_check_mark: |  |  | False |
+|232| azure-resourcemanager-search | 2.56.0 | 2026-11-06 | TypeSpec | :white_check_mark: |  |  | False |
 |233| azure-resourcemanager-monitor | 2.55.0-beta.1 | 2026-11-06 | TypeSpec | :white_check_mark: |  |  | False |
-|234| azure-resourcemanager-servicebus | 2.55.0-beta.1 | 2026-11-06 | TypeSpec | :white_check_mark: |  |  | False |
-|235| azure-resourcemanager-search | 2.56.0 | 2026-11-06 | TypeSpec | :white_check_mark: |  |  | False |
-|236| azure-resourcemanager-eventhubs | 2.55.0-beta.1 | 2026-11-06 | TypeSpec | :white_check_mark: |  |  | False |
+|234| azure-resourcemanager-eventhubs | 2.55.0-beta.1 | 2026-11-06 | TypeSpec | :white_check_mark: |  |  | False |
+|235| azure-resourcemanager-servicebus | 2.55.0-beta.1 | 2026-11-06 | TypeSpec | :white_check_mark: |  |  | False |
+|236| azure-resourcemanager-horizondb | 1.0.0-beta.4 | 2026-11-06 | TypeSpec | :white_check_mark: |  |  | False |
 |237| azure-resourcemanager-redisenterprise | 2.3.0-beta.1 | 2026-11-09 | TypeSpec | :white_check_mark: |  |  | False |
 |238| azure-resourcemanager-aiinfraoptimization | 1.0.0-beta.2 | 2026-11-10 | TypeSpec | :white_check_mark: |  |  | False |
-|239| azure-resourcemanager-keyvault | 2.58.0-beta.1 | 2026-11-11 | TypeSpec | :white_check_mark: |  |  | False |
-|240| azure-resourcemanager-privatedns | 2.55.0-beta.1 | 2026-11-11 | TypeSpec | :white_check_mark: |  |  | False |
+|239| azure-resourcemanager-privatedns | 2.55.0-beta.1 | 2026-11-11 | TypeSpec | :white_check_mark: |  |  | False |
+|240| azure-resourcemanager-keyvault | 2.58.0-beta.1 | 2026-11-11 | TypeSpec | :white_check_mark: |  |  | False |
 |241| azure-resourcemanager-iothub | 1.4.0 | 2026-11-12 | TypeSpec | :white_check_mark: |  |  | False |
 |242| azure-resourcemanager-containerservicefleet | 1.5.0-beta.1 | 2026-11-13 | TypeSpec | :white_check_mark: |  |  | False |
 |243| azure-resourcemanager-cognitiveservices | 1.6.0-beta.1 | 2026-11-16 | TypeSpec | :white_check_mark: |  |  | False |
-|244| azure-resourcemanager-containerservice | 2.68.0-beta.1 | 2026-11-17 | TypeSpec | :white_check_mark: |  |  | False |
-|245| azure-resourcemanager-networksecurity | 1.0.0-beta.2 | 2026-11-17 | TypeSpec | :white_check_mark: |  |  | False |
-|246| azure-resourcemanager-confluent | 1.3.0-beta.2 | 2026-11-18 | TypeSpec | :white_check_mark: |  |  | False |
-|247| azure-resourcemanager-network | 2.64.0 | 2026-11-18 | TypeSpec | :white_check_mark: |  |  | False |
+|244| azure-resourcemanager-networksecurity | 1.0.0-beta.2 | 2026-11-17 | TypeSpec | :white_check_mark: |  |  | False |
+|245| azure-resourcemanager-containerservice | 2.68.0-beta.1 | 2026-11-17 | TypeSpec | :white_check_mark: |  |  | False |
+|246| azure-resourcemanager-network | 2.64.0 | 2026-11-18 | TypeSpec | :white_check_mark: |  |  | False |
+|247| azure-resourcemanager-confluent | 1.3.0-beta.2 | 2026-11-18 | TypeSpec | :white_check_mark: |  |  | False |
 |248| azure-resourcemanager-batch | 4.0.0 | 2026-11-19 | TypeSpec | :white_check_mark: |  |  | False |
 |249| azure-resourcemanager-compute-bulkactions | 1.0.0 | 2026-11-20 | TypeSpec | :white_check_mark: |  |  | False |
 |250| azure-resourcemanager-containerregistry | 2.57.0 | 2026-11-20 | TypeSpec | :white_check_mark: |  |  | False |
@@ -270,8 +270,8 @@ Generated At: 2026-12-13 07:16:05.458291
 |255| azure-resourcemanager-compute | 2.63.2 | 2026-12-02 | TypeSpec | :white_check_mark: |  |  | False |
 |256| azure-resourcemanager-compute-workloadmanager | 1.0.0-beta.2 | 2026-12-03 | TypeSpec | :white_check_mark: |  |  | False |
 |257| azure-resourcemanager-resourcehealth | 1.1.0 | 2026-12-04 | TypeSpec | :white_check_mark: |  |  | False |
-|258| azure-resourcemanager-appnetwork | 1.0.0 | 2026-12-08 | TypeSpec | :white_check_mark: |  |  | False |
-|259| azure-resourcemanager-netapp | 2.7.0 | 2026-12-08 | TypeSpec | :white_check_mark: |  |  | False |
+|258| azure-resourcemanager-netapp | 2.7.0 | 2026-12-08 | TypeSpec | :white_check_mark: |  |  | False |
+|259| azure-resourcemanager-appnetwork | 1.0.0 | 2026-12-08 | TypeSpec | :white_check_mark: |  |  | False |
 |260| azure-resourcemanager-containerinstance | 2.56.0 | 2026-12-09 | TypeSpec | :white_check_mark: |  |  | False |
 |261| azure-resourcemanager-paloaltonetworks-ngfw | 1.4.0-beta.1 | 2026-12-10 | TypeSpec | :white_check_mark: |  |  | False |
 |262| azure-resourcemanager-dataprotection | 1.7.0 | 2026-12-15 | TypeSpec | :white_check_mark: |  |  | False |
