@@ -1,7 +1,7 @@
 
 # MGMT SDK for azure-json migration
 
-Generated At: 2026-12-23 22:30:18.645644
+Generated At: 2026-12-24 22:26:17.366366
 
 ## Summary
 
@@ -236,47 +236,47 @@ Generated At: 2026-12-23 22:30:18.645644
 |221| azure-resourcemanager-iothub | 1.4.0 | 2026-11-12 | TypeSpec | :white_check_mark: |  |  | False |
 |222| azure-resourcemanager-containerservicefleet | 1.5.0-beta.1 | 2026-11-13 | TypeSpec | :white_check_mark: |  |  | False |
 |223| azure-resourcemanager-cognitiveservices | 1.6.0-beta.1 | 2026-11-16 | TypeSpec | :white_check_mark: |  |  | False |
-|224| azure-resourcemanager-containerservice | 2.68.0-beta.1 | 2026-11-17 | TypeSpec | :white_check_mark: |  |  | False |
-|225| azure-resourcemanager-networksecurity | 1.0.0-beta.2 | 2026-11-17 | TypeSpec | :white_check_mark: |  |  | False |
-|226| azure-resourcemanager-migrate-containerappsassessments | 1.0.0-beta.1 | 2026-11-18 | TypeSpec | :white_check_mark: |  |  | False |
-|227| azure-resourcemanager-quota | 2.1.0-beta.1 | 2026-11-19 | TypeSpec | :white_check_mark: |  |  | False |
-|228| azure-resourcemanager-batch | 4.0.0 | 2026-11-19 | TypeSpec | :white_check_mark: |  |  | False |
-|229| azure-resourcemanager-elastic | 1.3.0-beta.1 | 2026-11-19 | TypeSpec | :white_check_mark: |  |  | False |
-|230| azure-resourcemanager-compute-bulkactions | 1.0.0 | 2026-11-20 | TypeSpec | :white_check_mark: |  |  | False |
-|231| azure-resourcemanager-servicefabricmanagedclusters | 1.2.0-beta.3 | 2026-11-23 | TypeSpec | :white_check_mark: |  |  | False |
-|232| azure-resourcemanager-machinelearning | 2.1.0 | 2026-11-23 | TypeSpec | :white_check_mark: |  |  | False |
-|233| azure-resourcemanager-digitalassets | 1.0.0-beta.1 | 2026-11-25 | TypeSpec | :white_check_mark: |  |  | False |
-|234| azure-resourcemanager-postgresqlflexibleserver | 3.1.0 | 2026-11-26 | TypeSpec | :white_check_mark: |  |  | False |
-|235| azure-resourcemanager-azurestackhci | 1.3.0 | 2026-11-30 | TypeSpec | :white_check_mark: |  |  | False |
-|236| azure-resourcemanager-mongocluster | 1.4.0-beta.1 | 2026-11-30 | TypeSpec | :white_check_mark: |  |  | False |
-|237| azure-resourcemanager-compute-workloadmanager | 1.0.0-beta.2 | 2026-12-03 | TypeSpec | :white_check_mark: |  |  | False |
-|238| azure-resourcemanager-marketplace-professionalservice | 1.0.0-beta.1 | 2026-12-03 | TypeSpec | :white_check_mark: |  |  | False |
-|239| azure-resourcemanager-enclave | 1.1.0-beta.1 | 2026-12-04 | TypeSpec | :white_check_mark: |  |  | False |
-|240| azure-resourcemanager-resourcehealth | 1.1.0 | 2026-12-04 | TypeSpec | :white_check_mark: |  |  | False |
-|241| azure-resourcemanager-appnetwork | 1.0.0 | 2026-12-08 | TypeSpec | :white_check_mark: |  |  | False |
-|242| azure-resourcemanager-confluent | 1.3.0-beta.3 | 2026-12-08 | TypeSpec | :white_check_mark: |  |  | False |
-|243| azure-resourcemanager-paloaltonetworks-ngfw | 1.4.0-beta.1 | 2026-12-10 | TypeSpec | :white_check_mark: |  |  | False |
-|244| azure-resourcemanager-authorization | 2.54.2 | 2026-12-11 | TypeSpec | :white_check_mark: |  |  | False |
-|245| azure-resourcemanager-dns | 2.54.2 | 2026-12-11 | TypeSpec | :white_check_mark: |  |  | False |
-|246| azure-resourcemanager-cdn | 2.55.2 | 2026-12-11 | TypeSpec | :white_check_mark: |  |  | False |
-|247| azure-resourcemanager-trafficmanager | 2.55.2 | 2026-12-11 | TypeSpec | :white_check_mark: |  |  | False |
-|248| azure-resourcemanager-msi | 2.55.2 | 2026-12-11 | Swagger | :white_check_mark: |  | msi | False |
-|249| azure-resourcemanager-containerinstance | 2.56.1 | 2026-12-11 | TypeSpec | :white_check_mark: |  |  | False |
-|250| azure-resourcemanager-desktopvirtualization | 1.3.0-beta.1 | 2026-12-11 | TypeSpec | :white_check_mark: |  |  | False |
-|251| azure-resourcemanager-resources | 2.56.2 | 2026-12-11 | TypeSpec | :white_check_mark: |  |  | False |
-|252| azure-resourcemanager-redis | 2.54.2 | 2026-12-11 | TypeSpec | :white_check_mark: |  |  | False |
-|253| azure-resourcemanager-storage | 2.60.2 | 2026-12-11 | TypeSpec | :white_check_mark: |  |  | False |
-|254| azure-resourcemanager-search | 2.56.1 | 2026-12-11 | TypeSpec | :white_check_mark: |  |  | False |
-|255| azure-resourcemanager-containerregistry | 2.57.1 | 2026-12-11 | TypeSpec | :white_check_mark: |  |  | False |
-|256| azure-resourcemanager-compute | 2.63.3 | 2026-12-11 | TypeSpec | :white_check_mark: |  |  | False |
-|257| azure-resourcemanager-cosmos | 2.56.2 | 2026-12-11 | TypeSpec | :white_check_mark: |  |  | False |
-|258| azure-resourcemanager-network | 2.64.1 | 2026-12-11 | TypeSpec | :white_check_mark: |  |  | False |
-|259| azure-resourcemanager-sql | 2.55.2 | 2026-12-11 | TypeSpec | :white_check_mark: |  |  | False |
-|260| azure-resourcemanager-netapp | 2.8.0-beta.1 | 2026-12-14 | TypeSpec | :white_check_mark: |  |  | False |
-|261| azure-resourcemanager-dataprotection | 1.8.0-beta.1 | 2026-12-16 | TypeSpec | :white_check_mark: |  |  | False |
-|262| azure-resourcemanager-appservice | 2.58.0 | 2026-12-17 | TypeSpec | :white_check_mark: |  |  | False |
-|263| azure-resourcemanager-compute-recommender | 1.0.0 | 2026-12-17 | TypeSpec | :white_check_mark: |  |  | False |
-|264| azure-resourcemanager-datatransfer | 1.0.0-beta.3 | 2026-12-22 | TypeSpec | :white_check_mark: |  |  | False |
+|224| azure-resourcemanager-networksecurity | 1.0.0-beta.2 | 2026-11-17 | TypeSpec | :white_check_mark: |  |  | False |
+|225| azure-resourcemanager-migrate-containerappsassessments | 1.0.0-beta.1 | 2026-11-18 | TypeSpec | :white_check_mark: |  |  | False |
+|226| azure-resourcemanager-quota | 2.1.0-beta.1 | 2026-11-19 | TypeSpec | :white_check_mark: |  |  | False |
+|227| azure-resourcemanager-batch | 4.0.0 | 2026-11-19 | TypeSpec | :white_check_mark: |  |  | False |
+|228| azure-resourcemanager-elastic | 1.3.0-beta.1 | 2026-11-19 | TypeSpec | :white_check_mark: |  |  | False |
+|229| azure-resourcemanager-compute-bulkactions | 1.0.0 | 2026-11-20 | TypeSpec | :white_check_mark: |  |  | False |
+|230| azure-resourcemanager-servicefabricmanagedclusters | 1.2.0-beta.3 | 2026-11-23 | TypeSpec | :white_check_mark: |  |  | False |
+|231| azure-resourcemanager-machinelearning | 2.1.0 | 2026-11-23 | TypeSpec | :white_check_mark: |  |  | False |
+|232| azure-resourcemanager-digitalassets | 1.0.0-beta.1 | 2026-11-25 | TypeSpec | :white_check_mark: |  |  | False |
+|233| azure-resourcemanager-postgresqlflexibleserver | 3.1.0 | 2026-11-26 | TypeSpec | :white_check_mark: |  |  | False |
+|234| azure-resourcemanager-azurestackhci | 1.3.0 | 2026-11-30 | TypeSpec | :white_check_mark: |  |  | False |
+|235| azure-resourcemanager-mongocluster | 1.4.0-beta.1 | 2026-11-30 | TypeSpec | :white_check_mark: |  |  | False |
+|236| azure-resourcemanager-compute-workloadmanager | 1.0.0-beta.2 | 2026-12-03 | TypeSpec | :white_check_mark: |  |  | False |
+|237| azure-resourcemanager-marketplace-professionalservice | 1.0.0-beta.1 | 2026-12-03 | TypeSpec | :white_check_mark: |  |  | False |
+|238| azure-resourcemanager-enclave | 1.1.0-beta.1 | 2026-12-04 | TypeSpec | :white_check_mark: |  |  | False |
+|239| azure-resourcemanager-resourcehealth | 1.1.0 | 2026-12-04 | TypeSpec | :white_check_mark: |  |  | False |
+|240| azure-resourcemanager-appnetwork | 1.0.0 | 2026-12-08 | TypeSpec | :white_check_mark: |  |  | False |
+|241| azure-resourcemanager-confluent | 1.3.0-beta.3 | 2026-12-08 | TypeSpec | :white_check_mark: |  |  | False |
+|242| azure-resourcemanager-paloaltonetworks-ngfw | 1.4.0-beta.1 | 2026-12-10 | TypeSpec | :white_check_mark: |  |  | False |
+|243| azure-resourcemanager-authorization | 2.54.2 | 2026-12-11 | TypeSpec | :white_check_mark: |  |  | False |
+|244| azure-resourcemanager-dns | 2.54.2 | 2026-12-11 | TypeSpec | :white_check_mark: |  |  | False |
+|245| azure-resourcemanager-cdn | 2.55.2 | 2026-12-11 | TypeSpec | :white_check_mark: |  |  | False |
+|246| azure-resourcemanager-trafficmanager | 2.55.2 | 2026-12-11 | TypeSpec | :white_check_mark: |  |  | False |
+|247| azure-resourcemanager-msi | 2.55.2 | 2026-12-11 | Swagger | :white_check_mark: |  | msi | False |
+|248| azure-resourcemanager-containerinstance | 2.56.1 | 2026-12-11 | TypeSpec | :white_check_mark: |  |  | False |
+|249| azure-resourcemanager-desktopvirtualization | 1.3.0-beta.1 | 2026-12-11 | TypeSpec | :white_check_mark: |  |  | False |
+|250| azure-resourcemanager-resources | 2.56.2 | 2026-12-11 | TypeSpec | :white_check_mark: |  |  | False |
+|251| azure-resourcemanager-redis | 2.54.2 | 2026-12-11 | TypeSpec | :white_check_mark: |  |  | False |
+|252| azure-resourcemanager-storage | 2.60.2 | 2026-12-11 | TypeSpec | :white_check_mark: |  |  | False |
+|253| azure-resourcemanager-search | 2.56.1 | 2026-12-11 | TypeSpec | :white_check_mark: |  |  | False |
+|254| azure-resourcemanager-containerregistry | 2.57.1 | 2026-12-11 | TypeSpec | :white_check_mark: |  |  | False |
+|255| azure-resourcemanager-compute | 2.63.3 | 2026-12-11 | TypeSpec | :white_check_mark: |  |  | False |
+|256| azure-resourcemanager-cosmos | 2.56.2 | 2026-12-11 | TypeSpec | :white_check_mark: |  |  | False |
+|257| azure-resourcemanager-sql | 2.55.2 | 2026-12-11 | TypeSpec | :white_check_mark: |  |  | False |
+|258| azure-resourcemanager-netapp | 2.8.0-beta.1 | 2026-12-14 | TypeSpec | :white_check_mark: |  |  | False |
+|259| azure-resourcemanager-dataprotection | 1.8.0-beta.1 | 2026-12-16 | TypeSpec | :white_check_mark: |  |  | False |
+|260| azure-resourcemanager-appservice | 2.58.0 | 2026-12-17 | TypeSpec | :white_check_mark: |  |  | False |
+|261| azure-resourcemanager-compute-recommender | 1.0.0 | 2026-12-17 | TypeSpec | :white_check_mark: |  |  | False |
+|262| azure-resourcemanager-containerservice | 2.68.0 | 2026-12-22 | TypeSpec | :white_check_mark: |  |  | False |
+|263| azure-resourcemanager-datatransfer | 1.0.0-beta.3 | 2026-12-22 | TypeSpec | :white_check_mark: |  |  | False |
+|264| azure-resourcemanager-network | 2.65.0 | 2026-12-23 | TypeSpec | :white_check_mark: |  |  | False |
 
 ## Not planned
 
